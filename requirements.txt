@@ -1,0 +1,26 @@
+# Core Dependencies for Space & Aerospace RAG Chatbot
+# LangChain and related packages
+langchain==0.1.0
+langchain-community==0.0.13
+langchain-openai==0.0.2
+
+# Vector Database
+chromadb==0.4.22
+
+# Document Processing
+pypdf==3.17.4
+python-docx==1.1.0
+
+# OpenAI API
+openai==1.7.2
+
+# Ollama for FREE unlimited local LLM
+ollama
+
+# Web Framework
+streamlit==1.29.0
+flask==3.0.0
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
